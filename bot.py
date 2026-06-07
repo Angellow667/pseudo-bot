@@ -27,4 +27,4 @@ async def on_member_update(before, after):
             print("❌ Permissions insuffisantes")
 
 import os
-client.run(os.environ["MTUxMzAwNzgzOTQ1MzUxMTcyMQ.GoZgbx.B-uQoZ9VYe9JIGBTCmo5YnMyv4wFISU-mRPDT4"])
+client.run(os.environ["DISCORD_TOKEN"])
